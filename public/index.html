@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a352b" />
+    <meta name="description" content="سكربتات تصوير جمال البنداري لمحتوى الحج والعمرة، منظمة وجاهزة للنسخ والمتابعة." />
+    <meta property="og:title" content="سكربت تصوير جمال البنداري" />
+    <meta property="og:description" content="لوحة منظمة لمتابعة سكربتات الحج والعمرة وحالة التصوير والملاحظات." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/og-image.jpg" />
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800&family=Tajawal:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>سكربت تصوير جمال البنداري</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#scripts">انتقل إلى السكربتات</a>
+
+    <header class="brand-hero" aria-label="هوية جمال البنداري">
+      <img src="/assets/brand-cover.png" alt="جمال البنداري — رئيس مجلس إدارة جافلين ترافيل للسياحة" />
+    </header>
+
+    <main>
+      <section class="intro container" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <span class="eyebrow">لوحة إدارة المحتوى</span>
+          <h1 id="page-title">سكربت تصوير جمال البنداري</h1>
+          <p>رئيس مجلس إدارة جافلين ترافيل للسياحة</p>
+        </div>
+        <img class="brand-logo" src="/assets/logo-mark.png" alt="شعار جمال البنداري — رفيقك إلى الحرمين" />
+      </section>
+
+      <section class="dashboard container" aria-label="ملخص السكربتات">
+        <article class="stat-card">
+          <span>إجمالي السكربتات</span>
+          <strong id="total-count">14</strong>
+        </article>
+        <article class="stat-card">
+          <span>جاهز للتصوير</span>
+          <strong id="ready-count">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>تم التصوير</span>
+          <strong id="filmed-count">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>آخر تحديث</span>
+          <strong id="last-updated">—</strong>
+        </article>
+      </section>
+
+      <section class="controls-wrap container" aria-label="البحث والفلترة">
+        <div class="search-field">
+          <label for="search-input">البحث في السكربتات</label>
+          <div class="input-shell">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></svg>
+            <input id="search-input" type="search" placeholder="ابحث بالعنوان أو كلمة من السكربت" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="filter-field">
+          <label for="type-filter">نوع المحتوى</label>
+          <select id="type-filter">
+            <option value="all">كل الأنواع</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="status-filter">حالة التصوير</label>
+          <select id="status-filter">
+            <option value="all">كل الحالات</option>
+            <option value="new">غير محدد</option>
+            <option value="ready">جاهز للتصوير</option>
+            <option value="filmed">تم التصوير</option>
+          </select>
+        </div>
+
+        <button class="secondary-button" id="toggle-all" type="button">فتح الكل</button>
+      </section>
+
+      <div id="sync-banner" class="sync-banner container" role="status" aria-live="polite" hidden></div>
+
+      <section id="scripts" class="scripts-grid container" aria-live="polite" aria-label="قائمة السكربتات"></section>
+
+      <section id="empty-state" class="empty-state container" hidden>
+        <img src="/assets/logo-mark.png" alt="" />
+        <h2>مفيش سكربتات مطابقة</h2>
+        <p>غيّر كلمة البحث أو اختار فلتر مختلف.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <img src="/assets/logo-mark.png" alt="شعار جمال البنداري" />
+        <p>سكربت تصوير جمال البنداري</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

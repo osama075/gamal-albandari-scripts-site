@@ -1,0 +1,13 @@
+{
+  "name": "gamal-albandari-scripts-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "لوحة سكربتات تصوير جمال البنداري مع مزامنة مشتركة عبر Netlify Blobs",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.9"
+  }
+}
